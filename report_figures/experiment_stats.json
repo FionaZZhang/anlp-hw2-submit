@@ -1,0 +1,49 @@
+{
+  "results": [
+    {
+      "config_name": "baseline_hybrid_rrf",
+      "num_documents": 51,
+      "num_chunks": 432,
+      "indexing_time": 9.07605791091919,
+      "avg_retrieval_time": 0.16555501245389317,
+      "avg_generation_time": 104.06327668572688,
+      "total_time": 16374.151671886444,
+      "output_file": "experiment_outputs/baseline_hybrid_rrf.json"
+    },
+    {
+      "config_name": "full_dense",
+      "num_documents": 68,
+      "num_chunks": 506,
+      "indexing_time": 12.378205060958862,
+      "avg_retrieval_time": 0.11260413060522383,
+      "avg_generation_time": 127.83186618385801,
+      "total_time": 20101.04568195343,
+      "output_file": "experiment_outputs/full_dense.json"
+    },
+    {
+      "config_name": "full_sparse",
+      "num_documents": 68,
+      "num_chunks": 506,
+      "indexing_time": 0.3370840549468994,
+      "avg_retrieval_time": 0.04259279579114003,
+      "avg_generation_time": 66.91351075992463,
+      "total_time": 10513.7501578331,
+      "output_file": "experiment_outputs/full_sparse.json"
+    },
+    {
+      "config_name": "full_hybrid_rrf",
+      "num_documents": 68,
+      "num_chunks": 506,
+      "indexing_time": 10.40298581123352,
+      "avg_retrieval_time": 0.14340092118378658,
+      "avg_generation_time": 57.943078352387545,
+      "total_time": 9131.191698789597,
+      "output_file": "experiment_outputs/full_hybrid_rrf.json"
+    }
+  ],
+  "summary": {
+    "total_experiments": 4,
+    "avg_retrieval_time_ms": 116.0382150085109,
+    "avg_generation_time_s": 89.18793299547427
+  }
+}
